@@ -1,0 +1,22 @@
+[project]
+name = "media_tools"
+version = "0.1.0"
+description = "Personal collection of scripts for media conversion, processing, and automation (audio/video) built primarily around `ffmpeg`."
+readme = "README.md"
+requires-python = ">=3.14"
+
+dependencies = [
+    "certifi==2026.1.4",
+    "charset-normalizer==3.4.4",
+    "idna==3.11",
+    "requests==2.32.5",
+    "urllib3==2.6.3",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["src"]
+sources = { src = "" }

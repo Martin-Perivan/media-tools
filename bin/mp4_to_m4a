@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# bin/mp4_to_m4a
+
+PROJECT_DIR="$HOME/Projects/GitHub/media-tools"
+
+exec uv run \
+  --project "$PROJECT_DIR" \
+  --with-editable "$PROJECT_DIR" \
+  --directory "$PWD" \
+  python -m audio_tools.main "$@"
